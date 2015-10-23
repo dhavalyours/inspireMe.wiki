@@ -19,7 +19,7 @@ The Android link for this app is  [Download on Playstore](http://bit.ly/inspireM
 
 ![](https://lh3.googleusercontent.com/lrOlwLiuPiDaT3f8UURyMP_TZu2HjhXri8TTTQ0m_xTLo15oMA6zdFK29ClXd9x27tg=h900-rw)
 
-# ** App Video Preview **
+# **App Video Preview**
 Video Url : https://youtu.be/Zb7grqfzDtw
 
 
