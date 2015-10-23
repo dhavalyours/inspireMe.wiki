@@ -18,5 +18,8 @@ The Android link for this app is  [Download on Playstore](http://bit.ly/inspireM
 **Steps To Install**
 
 1. Install ionic framework from [Install ionic Framework](http://ionicframework.com/docs/guide/installation.html)
+
 2. Run ionic serve --lab in root folder.
 
+
+<iframe width="420" height="315" src="https://www.youtube.com/embed/Zb7grqfzDtw" frameborder="0" allowfullscreen></iframe>
