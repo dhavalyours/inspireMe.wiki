@@ -16,7 +16,7 @@ inspireMe is a quote application written in ionic framework to let users browse 
 
 # **Steps To Install**
 
-1. Install ionic framework from <a href="http://ionicframework.com/docs/guide/installation.html">Install ionic Framework</a>
+1. Install ionic framework from <a href="http://ionicframework.com/docs/guide/installation.html" target="_blank">Install ionic Framework</a>
 2. Run ionic serve --lab in root folder.
 
 # **App Preview Images**
