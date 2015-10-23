@@ -1,7 +1,7 @@
 
 **Steps To Install**
 
-1. Install ionic framework from [Install IOINC Framework](http://ionicframework.com/docs/guide/installation.html)
+1. Install ionic framework from [Install ionic Framework](http://ionicframework.com/docs/guide/installation.html)
 2. Run ionic serve --lab in root folder.
 
 
