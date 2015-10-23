@@ -2,11 +2,6 @@
 
 Quotes App made on  IONIC Framework.
 
-**Steps To Install**
-
-1. Install ionic framework from [Install ionic Framework](http://ionicframework.com/docs/guide/installation.html)
-2. Run ionic serve --lab in root folder.
-
 The Android link for this app is  [Download on Playstore](http://bit.ly/inspireMeAndroid)
 
 **App Preview Images**
@@ -18,3 +13,10 @@ The Android link for this app is  [Download on Playstore](http://bit.ly/inspireM
 ![](https://lh3.googleusercontent.com/9T8TbYqrhyrwEZBFi_eGtlxHA6DfsGvh8qHOS14uI4phRnpeqDl3l4NfhNOIsila8L4=h900-rw)
 
 ![](https://lh3.googleusercontent.com/lrOlwLiuPiDaT3f8UURyMP_TZu2HjhXri8TTTQ0m_xTLo15oMA6zdFK29ClXd9x27tg=h900-rw)
+
+
+**Steps To Install**
+
+1. Install ionic framework from [Install ionic Framework](http://ionicframework.com/docs/guide/installation.html)
+2. Run ionic serve --lab in root folder.
+
