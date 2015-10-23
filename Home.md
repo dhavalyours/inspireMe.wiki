@@ -2,7 +2,8 @@
 
 Quotes App made on  IONIC Framework.
 
-The Android link for this app is  [Download on Playstore](http://bit.ly/inspireMeAndroid)
+The Android link for this app is  <a href="http://bit.ly/inspireMeAndroid" target="_blank">Download on Playstore</a>
+
 
 # **What is it ?**
 
@@ -15,7 +16,7 @@ inspireMe is a quote application written in ionic framework to let users browse 
 
 # **Steps To Install**
 
-1. Install ionic framework from [Install ionic Framework](http://ionicframework.com/docs/guide/installation.html)
+1. Install ionic framework from <a href="http://ionicframework.com/docs/guide/installation.html">Install ionic Framework</a>
 2. Run ionic serve --lab in root folder.
 
 # **App Preview Images**
@@ -29,7 +30,7 @@ inspireMe is a quote application written in ionic framework to let users browse 
 ![](https://lh3.googleusercontent.com/lrOlwLiuPiDaT3f8UURyMP_TZu2HjhXri8TTTQ0m_xTLo15oMA6zdFK29ClXd9x27tg=h900-rw)
 
 # **App Video Preview**
-Video Url : https://youtu.be/Zb7grqfzDtw
+Video Url : <a href="https://youtu.be/Zb7grqfzDtw" target="_blank"> Watch Video</a>
 
 
 # **Contribute!**
