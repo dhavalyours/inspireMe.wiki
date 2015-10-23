@@ -43,9 +43,9 @@ You should fork the repo as described here: http://help.github.com/fork-a-repo/
 
 The quotes shown in the app have been scrapped from following sources
 
-1. Flickr [http://www.flickr.com](Link)
-2. Twitter FreakyTheory [Link](https://twitter.com/FreakyTheory)
-3. Twitter quotes [Link](https://twitter.com/quotes)
+1. Flickr <a href="http://www.flickr.com" target="_blank">Link</a>
+2. Twitter <a href="https://twitter.com/FreakyTheory" target="_blank">FreakyTheory</a> 
+3. Twitter <a href="https://twitter.com/quotes" target="_blank">Quotes</a> 
 
 
 # **License**
@@ -61,5 +61,5 @@ Please check GNU General Public License at http://www.gnu.org/licenses.
 
 Written by Dhaval Pancholi,
 
-contact me on email at dhavalyours@gmail.com
+contact me on email at <a href="mailto:dhavalyours@gmail.com" target="_blank">dhavalyours@gmail.com</a>
 
