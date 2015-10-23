@@ -1,6 +1,6 @@
 # inspireMe
 
-Quotes App made on  IONIC Framework.
+Quotes App made in  ionic Framework.
 
 The Android link for this app is  <a href="http://bit.ly/inspireMeAndroid" target="_blank">Download on Playstore</a>
 
