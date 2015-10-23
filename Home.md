@@ -4,12 +4,12 @@ Quotes App made on  IONIC Framework.
 
 The Android link for this app is  [Download on Playstore](http://bit.ly/inspireMeAndroid)
 
-**Steps To Install**
+# **Steps To Install**
 
 1. Install ionic framework from [Install ionic Framework](http://ionicframework.com/docs/guide/installation.html)
 2. Run ionic serve --lab in root folder.
 
-**App Preview Images**
+# **App Preview Images**
 
 ![](https://lh3.googleusercontent.com/hNh9eqvm9OYUxAPZkTzCg69AoU1X_CSVCdkD__nCwWalPotiU69LqnL2vq_i5F9rMw=h900-rw)
 
@@ -19,17 +19,17 @@ The Android link for this app is  [Download on Playstore](http://bit.ly/inspireM
 
 ![](https://lh3.googleusercontent.com/lrOlwLiuPiDaT3f8UURyMP_TZu2HjhXri8TTTQ0m_xTLo15oMA6zdFK29ClXd9x27tg=h900-rw)
 
-** App Video Preview **
+# ** App Video Preview **
 Video Url : https://youtu.be/Zb7grqfzDtw
 
 
-**Contribute!**
+# **Contribute!**
 
 Code contributions are welcome!
 
 You should fork the repo as described here: http://help.github.com/fork-a-repo/
 
-**License**
+# **License**
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
@@ -38,7 +38,7 @@ This program is distributed in the hope it will be useful, but WITHOUT ANY WARRA
 Please check GNU General Public License at http://www.gnu.org/licenses.
 
 
-**Contacts**
+# **Contacts**
 
 Written by Dhaval Pancholi,
 
